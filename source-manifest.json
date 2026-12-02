@@ -1,0 +1,212 @@
+{
+  "version": 2,
+  "files": {
+    ".github/actions/setup-build/action.yml": {
+      "sha256": "fca2f2d6b44448f629d273efdb11ca0e1f5e09950400a342a180d8c9352d1212",
+      "source": "azoth/packages/common/.github/actions/setup-build/action.yml"
+    },
+    ".github/pull_request_template.md": {
+      "sha256": "27c4e81d552332d3739d12ccef58e89b15d2678b57ebd8163be3e4974d6ff0b8",
+      "source": "azoth/packages/common/.github/pull_request_template.md"
+    },
+    ".github/scripts/cla.py": {
+      "sha256": "9ef37ffeb681523732a40866f0fc487d43d98cd00e8825456eabfe70cdbf99dd",
+      "source": ".github/scripts/cla.py"
+    },
+    ".github/workflows/ci.yml": {
+      "sha256": "abf2185d250826109ca488e536c6bddcefe51e104ec876271c652c5d84ebef2e",
+      "source": "azoth/packages/common/.github/workflows/ci.yml"
+    },
+    ".github/workflows/cla.yml": {
+      "sha256": "3d0d3205ef0fde047a7f0d2ddcb1f0d1cc8da7237cfd1be045ae3c1c010578ec",
+      "source": "azoth/packages/common/.github/workflows/cla.yml"
+    },
+    ".gitignore": {
+      "sha256": "25ca404b018e3bca3ed3f6d8d12134daaa3d292209ac818cfadc64bd210986ad",
+      "source": "azoth/packages/common/.gitignore"
+    },
+    "CLA-SIGNING.md": {
+      "sha256": "094610cc69fd6a6a915aa54c3fa1da9559644a9c24322fb7423375bcb17cf23d",
+      "source": "azoth/packages/docs/CLA-SIGNING.md"
+    },
+    "CLA.md": {
+      "sha256": "96dd3a00af6f1b2691d4c1ae7e6819ab922378060ccb8abb236696f2a97d4380",
+      "source": "azoth/packages/docs/CLA.md"
+    },
+    "CMakeLists.txt": {
+      "sha256": "7c665452be2e4cc130e9c04d8bc9eb23b7818291b16ee1ae8ac04b3898d05077",
+      "source": "azoth/packages/libs/console/CMakeLists.txt"
+    },
+    "CONTRIBUTING.md": {
+      "sha256": "c18a93870045e6fd6f6cdfe0913a8328792a50d7e59142624ffbcde0bf947118",
+      "source": "azoth/packages/docs/CONTRIBUTING.md"
+    },
+    "LICENSE": {
+      "sha256": "89cbbb4275accf2f2f3f6b0b4b31375bc2e8de8312724cbc35053505e44da750",
+      "source": "LICENSES/LicenseRef-Azoth-Public-1.0.txt"
+    },
+    "LICENSES/LicenseRef-Azoth-Commercial.txt": {
+      "sha256": "9c72ba5db9c08c477520b8c211a23819eca1961b2020cf60036596f749287831",
+      "source": "LICENSES/LicenseRef-Azoth-Commercial.txt"
+    },
+    "LICENSES/LicenseRef-Azoth-Public-1.0.txt": {
+      "sha256": "89cbbb4275accf2f2f3f6b0b4b31375bc2e8de8312724cbc35053505e44da750",
+      "source": "LICENSES/LicenseRef-Azoth-Public-1.0.txt"
+    },
+    "README.md": {
+      "sha256": "b223d4a02dc7232ce724e050465d77f3c0e7c7d8118cf0764ab006a6dce7ce32",
+      "source": "azoth/packages/libs/console/README.md"
+    },
+    "cmake/AzothAppleLink.cmake": {
+      "sha256": "5e96831f5c60bcef96105901ba943b6f314c36f4cb5de9a8251cb20f1ecb72dd",
+      "source": "azoth/packages/cmake/AzothAppleLink.cmake"
+    },
+    "cmake/AzothApplyPatches.cmake": {
+      "sha256": "231398e8f38a1c868075c07dd2c0cd90ad6f88f9267931b588636f042b9930a3",
+      "source": "azoth/packages/cmake/AzothApplyPatches.cmake"
+    },
+    "cmake/AzothLibrary.cmake": {
+      "sha256": "994cf2793ee3fc4c9ffc48597eeefd86cc72256fdb6b573b89fb4f6109cf2873",
+      "source": "azoth/packages/cmake/AzothLibrary.cmake"
+    },
+    "cmake/AzothPublicSources.cmake": {
+      "sha256": "b9c2cece22d72f892984632a3521916ab7c83e697d4cdc09a27017413d8ed604",
+      "source": "azoth/packages/common/cmake/AzothPublicSources.cmake"
+    },
+    "cmake/Sources.cmake": {
+      "sha256": "14d2c0a3e9db50b3f5a660d72aefc82fe366820722dd5da538df76aa31dfc321",
+      "source": "azoth/packages/libs/console/cmake/Sources.cmake"
+    },
+    "lib/include/azoth/console/command_json.hpp": {
+      "sha256": "d9a1f6dc466fd5e37e365c4606068651ca74794ad0edd7d72d8a9c3580599bcc",
+      "source": "azoth/lib/include/azoth/console/command_json.hpp"
+    },
+    "lib/include/azoth/console/command_params.hpp": {
+      "sha256": "86dc19c024b974d8a904ab094ed5e96c7c51b27af40d94637f6213578f6073bf",
+      "source": "azoth/lib/include/azoth/console/command_params.hpp"
+    },
+    "lib/include/azoth/console/command_paths.hpp": {
+      "sha256": "cd8bf7aca84d627d19c4e05bde743f28c925d982920616fb48ae9fbee493e8e9",
+      "source": "azoth/lib/include/azoth/console/command_paths.hpp"
+    },
+    "lib/include/azoth/console/command_registry.hpp": {
+      "sha256": "fe1f562023937008eb9e13d3415fb9a1a5a0ba65c6170329cb71099e2bfaa30d",
+      "source": "azoth/lib/include/azoth/console/command_registry.hpp"
+    },
+    "lib/include/azoth/console/config_system.hpp": {
+      "sha256": "c4a72b92cc5567aada16b9d62624feefd5eca02af0e82e8dcc4880175b69cd46",
+      "source": "azoth/lib/include/azoth/console/config_system.hpp"
+    },
+    "lib/include/azoth/console/cvar.hpp": {
+      "sha256": "100d6945c038d8cd0ad6bbcace8bcc9ae300119a49b59ed5ebdd23f73525e2c7",
+      "source": "azoth/lib/include/azoth/console/cvar.hpp"
+    },
+    "lib/include/azoth/console/cvar_flags.hpp": {
+      "sha256": "8242755a04b79d64e60aa99f93278e04f163654fe12669c60d6ff8469c6b902d",
+      "source": "azoth/lib/include/azoth/console/cvar_flags.hpp"
+    },
+    "lib/include/azoth/console/metrics.hpp": {
+      "sha256": "534aa2f4e0fc05344d988156a69c14980c55fd9bd4ddbde9947b2e149106d445",
+      "source": "azoth/lib/include/azoth/console/metrics.hpp"
+    },
+    "lib/include/azoth/console/provider_scope.hpp": {
+      "sha256": "40e38fc7f9a986568a1a97310e3744e2dda79c7f907dd95f16f7213a1931f7b8",
+      "source": "azoth/lib/include/azoth/console/provider_scope.hpp"
+    },
+    "lib/pins/benchmark.cmake": {
+      "sha256": "c39686071ca98966865af51f2da972c46b4629ffcb7645731fc5fd93f263607b",
+      "source": "azoth/lib/pins/benchmark.cmake"
+    },
+    "lib/pins/googletest.cmake": {
+      "sha256": "03ed412348b8d000846a910ec99d23e651bffe0a91d50a684144b60455ac621a",
+      "source": "azoth/lib/pins/googletest.cmake"
+    },
+    "lib/pins/pinned_version.cmake": {
+      "sha256": "215890080cecd6421dbfbf4e868286ead9dab3f0712c366ff295df617fa046ea",
+      "source": "azoth/lib/pins/pinned_version.cmake"
+    },
+    "lib/src/console/command_json.cpp": {
+      "sha256": "eb4a26067b91d2e2b39645995717f912134e2f7b736066603a3afa82b32db1c3",
+      "source": "azoth/lib/src/console/command_json.cpp"
+    },
+    "lib/src/console/command_params.cpp": {
+      "sha256": "2869c5ac7dd16a23169fc6ba222cdf95348aea2e4fb04a3288c13b84cc634635",
+      "source": "azoth/lib/src/console/command_params.cpp"
+    },
+    "lib/src/console/command_paths.cpp": {
+      "sha256": "37fdc6cb471554ddbf4d73f4a95e4d541d168781a6fdabdacc8a073f1a572b93",
+      "source": "azoth/lib/src/console/command_paths.cpp"
+    },
+    "lib/src/console/command_registry.cpp": {
+      "sha256": "bbc337cf603d89933f5d6d517143423ab0c9dc89fb24bcfc18f5b79691d42265",
+      "source": "azoth/lib/src/console/command_registry.cpp"
+    },
+    "lib/src/console/config_system.cpp": {
+      "sha256": "5c944d186cf7e3335e51c4b8919833779134db3793dc0edb79d9555c411a6756",
+      "source": "azoth/lib/src/console/config_system.cpp"
+    },
+    "lib/src/console/cvar.cpp": {
+      "sha256": "f7230175c6972340dad6730dd7b6ea63c296f96c3b9ffc9df2d45f350c2feacf",
+      "source": "azoth/lib/src/console/cvar.cpp"
+    },
+    "lib/src/console/dotted_name.hpp": {
+      "sha256": "2e30f76a7028b5a77651ea8c335a386a4bfb7ed17f5dd37ba3533592c1c9e8f2",
+      "source": "azoth/lib/src/console/dotted_name.hpp"
+    },
+    "lib/src/console/metrics.cpp": {
+      "sha256": "5a19bfd0b780710181242e0a76179fa55d4962915c95da89cc5125d5e432e19c",
+      "source": "azoth/lib/src/console/metrics.cpp"
+    },
+    "lib/src/console/parse_number.hpp": {
+      "sha256": "4eb7f06351f9eb666b0c1ad93b0406b14d708efdaffd2914cd2d7693e017c9f2",
+      "source": "azoth/lib/src/console/parse_number.hpp"
+    },
+    "lib/src/console/provider_scope.cpp": {
+      "sha256": "02f0eba41bfc1fe0791f40f49ba2562043c62bbe7923fa3d3309cf91d057b27c",
+      "source": "azoth/lib/src/console/provider_scope.cpp"
+    },
+    "lib/src/console/simdjson.cmake": {
+      "sha256": "3ef04136da2ed6f04efaf4b4c05be7936d9a4dd78f262efa39ba8d7f740dc89f",
+      "source": "azoth/lib/src/console/simdjson.cmake"
+    },
+    "tests/console/cvar_tests.cpp": {
+      "sha256": "4c4922ddb846b7a7e11d0e5c5acaabf5229360645b640218de5153c564beb8b3",
+      "source": "azoth/tests/console/cvar_tests.cpp"
+    },
+    "tests/metrics_tests.cpp": {
+      "sha256": "be1699f84d49a5b0908b1238f681e82d79334c58cfd02acdf456164f42f8f709",
+      "source": "azoth/tests/metrics_tests.cpp"
+    }
+  },
+  "build": {
+    "HEADERS": [
+      "azoth/console/command_json.hpp",
+      "azoth/console/command_params.hpp",
+      "azoth/console/command_paths.hpp",
+      "azoth/console/command_registry.hpp",
+      "azoth/console/config_system.hpp",
+      "azoth/console/cvar.hpp",
+      "azoth/console/cvar_flags.hpp",
+      "azoth/console/metrics.hpp",
+      "azoth/console/provider_scope.hpp"
+    ],
+    "SOURCES": [
+      "console/command_json.cpp",
+      "console/command_params.cpp",
+      "console/command_paths.cpp",
+      "console/command_registry.cpp",
+      "console/config_system.cpp",
+      "console/cvar.cpp",
+      "console/metrics.cpp",
+      "console/provider_scope.cpp"
+    ],
+    "PRIVATE_HEADERS": [
+      "console/dotted_name.hpp",
+      "console/parse_number.hpp"
+    ],
+    "TESTS": [
+      "console/cvar_tests.cpp",
+      "metrics_tests.cpp"
+    ]
+  }
+}
